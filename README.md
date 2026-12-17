@@ -109,8 +109,12 @@ Interactive analytics application featuring:
 
 ---
 
-## 🏆 GitHub Trophies
+
+---
+
+## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rajputakshat875-star&theme=tokyonight&no-frame=true&margin-w=10" width="100%" alt="GitHub Trophies"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajputakshat875-star&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
 </p>
+
