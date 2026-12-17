@@ -1,16 +1,71 @@
-## Hi there 👋
+# 👋 Hi, I'm Akshat Rajput
 
-<!--
-**rajputakshat875-star/rajputakshat875-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Senior Technical Trainer | Python Developer | Data Analytics Enthusiast
 
-Here are some ideas to get you started:
+I am passionate about building real-world applications, exploring data, and teaching technology through practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on **Data Analytics & Python Projects**
+- 🌱 Learning and exploring **Machine Learning, Data Science & AI**
+- 👨‍💻 Working with **Python, SQL, Power BI and Streamlit**
+- 📊 Interested in **Data Analytics, Data Visualization & Automation**
+- 🎯 Goal: Build practical solutions and share technical knowledge.
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+
+Python | SQL | C | C++ | Java
+
+**Data Analytics**
+
+Pandas | NumPy | Matplotlib | Seaborn | Excel
+
+**Data Visualization**
+
+Power BI | Tableau | Streamlit
+
+**Database**
+
+MySQL
+
+**Tools**
+
+Git | GitHub | VS Code | Jupyter Notebook
+
+---
+
+## 🚀 Featured Projects
+
+### 📊 Data Analytics Dashboard
+- Interactive data analytics application.
+- One-click data cleaning.
+- Dynamic KPI dashboard.
+- Interactive charts and visualizations.
+
+**Tech Stack:** Python, Streamlit, Pandas, Matplotlib, Plotly
+
+🔗 [View Project](https://github.com/rajputakshat875-star/Data-Analytics-Project-)
+
+---
+
+## 📈 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rajputakshat875-star&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajputakshat875-star&layout=compact&theme=tokyonight)
+
+---
+
+## 🤝 Connect With Me
+
+- YouTube: [My YouTube Channel](https://www.youtube.com/@globalworldcomputer)
+- Instagram: [Instagram](https://www.instagram.com/prof_akshat_rajput/)
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/akshat-rajput-1385283a/)
+
+---
+
+⭐ Thanks for visiting my GitHub profile!
+
+**Keep Learning | Keep Building | Keep Growing 🚀**
