@@ -3,6 +3,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Akshat+Rajput;Senior+Technical+Trainer;Python+%7C+Java+%7C+C%2B%2B+Developer;Data+Analytics+%7C+Power+BI+%7C+SQL;AI+%7C+Machine+Learning+%7C+Deep+Learning;Keep+Learning+%7C+Keep+Building" alt="Typing SVG" />
 </p>
 
+
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=rajputakshat875-star&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+</p>
+
+
 # 👋 Hi, I'm Akshat Rajput
 
 ### Senior Technical Trainer | Software Developer | Data Analytics | AI/ML Enthusiast
