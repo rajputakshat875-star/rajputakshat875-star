@@ -112,5 +112,5 @@ Interactive analytics application featuring:
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rajputakshat875-star&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
+  <img src="https://github-profile-trophy.vercel.app/?username=rajputakshat875-star&theme=tokyonight&no-frame=true&margin-w=10" width="100%" alt="GitHub Trophies"/>
 </p>
