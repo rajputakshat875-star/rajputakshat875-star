@@ -1,71 +1,86 @@
 # 👋 Hi, I'm Akshat Rajput
 
-### Senior Technical Trainer | Python Developer | Data Analytics Enthusiast
+### Senior Technical Trainer | Software Developer | Data Analytics | AI/ML Enthusiast
 
-I am passionate about building real-world applications, exploring data, and teaching technology through practical projects.
+I am a technology enthusiast and Senior Technical Trainer with a passion for software development, data analytics, artificial intelligence, and building real-world applications.
 
-- 🔭 Currently working on **Data Analytics & Python Projects**
-- 🌱 Learning and exploring **Machine Learning, Data Science & AI**
-- 👨‍💻 Working with **Python, SQL, Power BI and Streamlit**
-- 📊 Interested in **Data Analytics, Data Visualization & Automation**
-- 🎯 Goal: Build practical solutions and share technical knowledge.
+I have hands-on knowledge of multiple programming languages, development technologies, data analytics tools, and machine learning concepts.
+
+I enjoy developing practical projects, exploring new technologies, and sharing technical knowledge through teaching and hands-on learning.
 
 ---
 
-## 🛠️ Technical Skills
+## 💻 Technical Skills
 
-**Programming Languages**
+### 🌐 Web Development
+- HTML5
+- CSS3
+- JavaScript
 
-Python | SQL | C | C++ | Java
+### 👨‍💻 Programming Languages
+- Python
+- Core Java
+- C
+- C++
 
-**Data Analytics**
+### 📊 Data Analytics & Data Science
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Advanced Excel
+- Streamlit
 
-Pandas | NumPy | Matplotlib | Seaborn | Excel
+### 📈 Business Intelligence
+- Microsoft Power BI
+- SQL
+- MySQL
 
-**Data Visualization**
-
-Power BI | Tableau | Streamlit
-
-**Database**
-
-MySQL
-
-**Tools**
-
-Git | GitHub | VS Code | Jupyter Notebook
+### 🤖 Artificial Intelligence & Machine Learning
+- Artificial Intelligence (AI)
+- Machine Learning (ML)
+- Deep Learning (DL)
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 📊 Data Analytics Dashboard
-- Interactive data analytics application.
-- One-click data cleaning.
-- Dynamic KPI dashboard.
-- Interactive charts and visualizations.
+Interactive analytics application featuring:
+- One-click data cleaning
+- Dynamic KPI dashboard
+- Statistical analysis
+- Interactive data visualization
+- 2D and 3D charts
 
-**Tech Stack:** Python, Streamlit, Pandas, Matplotlib, Plotly
+**Technologies:** Python, Streamlit, Pandas, Matplotlib, Plotly
 
-🔗 [View Project](https://github.com/rajputakshat875-star/Data-Analytics-Project-)
+[View Project](https://github.com/rajputakshat875-star/Data-Analytics-Project-)
 
 ---
 
-## 📈 GitHub Statistics
+## 🎯 Areas of Interest
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rajputakshat875-star&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajputakshat875-star&layout=compact&theme=tokyonight)
+- Software Development
+- Full Stack Development
+- Data Analytics
+- Data Science
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Business Intelligence
+- Automation
 
 ---
 
 ## 🤝 Connect With Me
 
-- YouTube: [My YouTube Channel](https://www.youtube.com/@globalworldcomputer)
-- Instagram: [Instagram](https://www.instagram.com/prof_akshat_rajput/)
-- LinkedIn: [LinkedIn](https://www.linkedin.com/in/akshat-rajput-1385283a/)
+- YouTube: [Global World Computer](https://www.youtube.com/@globalworldcomputer)
+- Instagram: [Prof. Akshat Rajput](https://www.instagram.com/prof_akshat_rajput/)
+- LinkedIn: [Akshat Rajput](https://www.linkedin.com/in/akshat-rajput-1385281aa/)
 
 ---
 
-⭐ Thanks for visiting my GitHub profile!
+⭐ Thanks for visiting my profile!
 
 **Keep Learning | Keep Building | Keep Growing 🚀**
