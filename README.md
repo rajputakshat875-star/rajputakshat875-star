@@ -21,9 +21,6 @@ I enjoy developing practical projects, exploring new technologies, and sharing t
 
 ---
 
-## 💻 Technical Skills
-
-
 ## 💻 Tech Stack & Skills
 
 ### 🌐 Web Development
