@@ -12,34 +12,37 @@ I enjoy developing practical projects, exploring new technologies, and sharing t
 
 ## 💻 Technical Skills
 
+
+## 💻 Tech Stack & Skills
+
 ### 🌐 Web Development
-- HTML5
-- CSS3
-- JavaScript
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### 👨‍💻 Programming Languages
-- Python
-- Core Java
-- C
-- C++
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-### 📊 Data Analytics & Data Science
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Advanced Excel
-- Streamlit
+### 📊 Data Analytics
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 
 ### 📈 Business Intelligence
-- Microsoft Power BI
-- SQL
-- MySQL
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-### 🤖 Artificial Intelligence & Machine Learning
-- Artificial Intelligence (AI)
-- Machine Learning (ML)
-- Deep Learning (DL)
+### 🤖 AI & Machine Learning
+![AI](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge)
+![ML](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
+![DL](https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge)
+
 
 ---
 
