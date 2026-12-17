@@ -92,3 +92,25 @@ Interactive analytics application featuring:
 ⭐ Thanks for visiting my profile!
 
 **Keep Learning | Keep Building | Keep Growing 🚀**
+
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rajputakshat875-star&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajputakshat875-star&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rajputakshat875-star&theme=tokyonight&hide_border=true" width="70%" />
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=rajputakshat875-star&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
+</p>
